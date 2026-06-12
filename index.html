@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Beautiful ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffb6d9,#ffd6ea,#ffeaf4);
+    overflow-x:hidden;
+    color:#fff;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%,rgba(255,255,255,.35),transparent 20%),
+    radial-gradient(circle at 80% 30%,rgba(255,255,255,.25),transparent 20%),
+    radial-gradient(circle at 40% 80%,rgba(255,255,255,.2),transparent 20%);
+    pointer-events:none;
+}
+
+.hearts{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:0;
+    pointer-events:none;
+}
+
+.heart{
+    position:absolute;
+    color:#ff4f9a;
+    animation:floatUp linear infinite;
+    opacity:.7;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(100vh) rotate(0deg);
+    }
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+    }
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+section{
+    margin:40px 0;
+}
+
+.card{
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.3);
+    border-radius:30px;
+    padding:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+    text-shadow:0 5px 20px rgba(0,0,0,.25);
+}
+
+.hero p{
+    font-size:1.2rem;
+}
+
+.script{
+    font-family:'Dancing Script',cursive;
+}
+
+.glow{
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #fff;
+    }
+    to{
+        text-shadow:0 0 25px #fff,0 0 45px #ff5ca8;
+    }
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    font-size:2.3rem;
+}
+
+.letter{
+    line-height:2;
+    font-size:1.08rem;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:25px;
+    object-fit:cover;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+    transition:.5s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05) rotate(1deg);
+}
+
+.video-wrapper{
+    position:relative;
+    width:100%;
+    padding-bottom:56.25%;
+    border-radius:25px;
+    overflow:hidden;
+}
+
+.video-wrapper iframe{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+.spotify{
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.final{
+    text-align:center;
+}
+
+.final h2{
+    font-size:2.5rem;
+}
+
+.final p{
+    font-size:1.15rem;
+    line-height:2;
+}
+
+.signature{
+    margin-top:25px;
+    font-size:2rem;
+}
+
+.footer{
+    text-align:center;
+    padding:30px;
+    opacity:.9;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.4rem;
+}
+
+h2{
+    font-size:1.8rem;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+
+<section class="hero">
+    <h1 class="glow">🎂 HAPPY BIRTHDAY BEAUTIFUL 🎉</h1>
+    <p>For the most amazing girl in the world ❤️</p>
+</section>
+
+<section>
+    <div class="card">
+        <h2 class="script">A Letter For You 💌</h2>
+
+        <div class="letter">
+
+            To the most beautiful girl in the world, Eniola ❤️✨<br><br>
+
+            Happy Birthday, Eni baby! 🎂🥳🌹 Getting to know you these past few months has been the absolute best thing to happen to me all year 🥹💖. You are so special to me, and I’m incredibly grateful for every single moment we spend together 🥰💫.<br><br>
+
+            I wish you the happiest of birthdays today! 🎉 May this new year of your life be filled with endless laughter, pure joy, and fulfilled wishes 🌟✨. Cheers to a beautiful new age and to many, many more birthdays celebrated together! 🥂💞<br><br>
+
+            Have fun today, my favorite! I love you dear ❤️
+        </div>
+
+        <div class="signature script">
+            From Ayanfe ❤️
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>📸 Beautiful Memories</h2>
+
+    <div class="gallery">
+
+        <img src="https://i.postimg.cc/02CBQmGT/IMG-20260412-WA0051.jpg" alt="Eniola">
+
+        <img src="https://i.postimg.cc/xCYmck3p/IMG-20260608-WA0027-1.jpg" alt="Eniola">
+
+    </div>
+</section>
+
+<section>
+    <div class="card">
+
+        <h2>🎥 Your Special Video</h2>
+
+        <div class="video-wrapper">
+
+            <iframe
+            src="https://drive.google.com/file/d/1RyQA9lKc5NCRKkpsTMV84UuOkHCU50da/preview"
+            allow="autoplay">
+            </iframe>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="card">
+
+        <h2>🎵 A Song For You</h2>
+
+        <p style="text-align:center;margin-bottom:20px;">
+            Play this before reading the next section ❤️✨
+        </p>
+
+        <div class="spotify">
+
+            <iframe style="border-radius:12px"
+            src="https://open.spotify.com/embed/track/5XeFesFbtLpXzIVDNQP22n"
+            width="100%"
+            height="152"
+            frameborder="0"
+            allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+            </iframe>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+
+    <div class="card final">
+
+        <h2>
+            =================================<br>
+            ✨ ONE LAST THING... ✨<br>
+            =================================
+        </h2>
+
+        <p>
+
+            Before you leave this page and continue enjoying your special day, there’s something I want to tell you from the deepest part of my heart. 💖<br><br>
+
+            These past few months have been genuinely unforgettable for me. Every conversation, every laugh, every random moment we've shared has become something I look forward to. 🌸✨<br><br>
+
+            You have a way of making ordinary days feel special. Somehow, you've become one of the brightest parts of my life, and I find myself smiling whenever I think about you. 🥹💕<br><br>
+
+            The truth is, my feelings for you have grown into something much deeper than I ever expected. I care about you a lot, and I wanted to be honest about that today. ❤️<br><br>
+
+            No matter what happens, I hope your birthday is filled with happiness, beautiful memories, and all the love you deserve. 🌹✨<br><br>
+
+            Whenever you're ready, come back to our chat and tell me how you feel. I'll be happy to hear your honest thoughts. 💫❤️
+
+        </p>
+
+        <div class="signature script">
+            Forever cheering for your happiness,<br>
+            Ayanfe ❤️
+        </div>
+
+    </div>
+
+</section>
+
+<div class="footer">
+    Made with ❤️ for Eniola
+</div>
+
+</div>
+
+<script>
+
+const heartsContainer = document.getElementById('hearts');
+
+for(let i=0;i<40;i++){
+
+    const heart=document.createElement('div');
+
+    heart.classList.add('heart');
+
+    heart.innerHTML='❤';
+
+    heart.style.left=Math.random()*100+'vw';
+
+    heart.style.fontSize=(Math.random()*25+15)+'px';
+
+    heart.style.animationDuration=(Math.random()*10+10)+'s';
+
+    heart.style.animationDelay=Math.random()*5+'s';
+
+    heartsContainer.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
